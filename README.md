@@ -4,7 +4,7 @@ A deep learning system that classifies oral diseases from images into six catego
 
 ---
 
-## 🎯 Project Goal
+## Project Goal
 
 The goal of this project is to compare several deep learning architectures for oral disease classification and deploy the best-performing one as an interactive application.
 
@@ -18,7 +18,7 @@ Three models were trained and evaluated:
 
 ---
 
-## ✨ Highlights
+## Highlights
 
 - **Data preparation:** The dataset was split into training, validation, and test sets before preprocessing.
 - **Data augmentation:** Random rotation, translation, horizontal flip, Gaussian noise, and contrast adjustment were applied to improve generalization.
@@ -28,7 +28,7 @@ Three models were trained and evaluated:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ├── Oral Diseases Image Classification.ipynb   # Full training & evaluation pipeline
@@ -39,7 +39,7 @@ Three models were trained and evaluated:
 
 ---
 
-## 🛠️ Built With
+## Built With
 
 - TensorFlow / Keras — model building & training
 - EfficientNetB0 / ResNet50 — transfer learning backbones
@@ -48,7 +48,7 @@ Three models were trained and evaluated:
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 ```bash
 pip install gradio tensorflow pillow numpy
@@ -59,7 +59,7 @@ Then upload one or more oral images to get instant predictions with confidence s
 
 ---
 
-## 🏁 Results
+## Results
 
 The EfficientNetB0 model outperformed both the custom CNN and ResNet50, particularly on the harder-to-classify categories, after class imbalance was addressed through oversampling.
 
